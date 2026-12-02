@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b16">
+<title>PIXORA CRICKET</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#071b16;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:23px 18px;background:#0c2920;
+ border-bottom:1px solid #244b39;
+}
+.logo{font-size:27px;font-weight:900;color:#42e695}
+.logo span{color:white}
+.sub{color:#a6c2b4;font-size:12px;margin-top:7px}
+nav{
+ display:flex;gap:10px;padding:15px;
+ overflow:auto;
+}
+nav button{
+ background:#18372c;color:white;border:0;
+ padding:11px 18px;border-radius:22px;
+ white-space:nowrap;
+}
+nav button.active{background:#36d98b;color:#062017}
+main{padding:15px}
+.heading{font-size:21px;font-weight:bold;margin:15px 0}
+.card{
+ background:#102b21;border:1px solid #28513d;
+ border-radius:15px;padding:18px;margin-bottom:14px;
+}
+.live{color:#42e695;font-size:12px;font-weight:bold}
+.title{font-size:17px;font-weight:bold;margin:12px 0}
+.muted{color:#a7bdb1;font-size:13px;line-height:1.6}
+.teams{display:flex;justify-content:space-between;
+ align-items:center;font-size:17px;font-weight:bold;
+ margin:18px 0}
+.score{color:#42e695;font-size:21px}
+footer{text-align:center;padding:25px;color:#91aa9e;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">PIXORA <span>CRICKET</span></div>
+ <div class="sub">YOUR HOME FOR CRICKET</div>
+</header>
+
+<nav>
+ <button class="active">Live</button>
+ <button>Upcoming</button>
+ <button>Results</button>
+ <button>IPL</button>
+ <button>International</button>
+</nav>
+
+<main>
+ <div class="heading">🏏 Live Cricket</div>
+
+ <div class="card">
+  <div class="live">● LIVE SCORES</div>
+  <div class="title">Cricket Matches</div>
+  <p class="muted">
+   Live match scores will appear here automatically
+   when the cricket score API is connected.
+  </p>
+ </div>
+
+ <div class="heading">🏆 Cricket World</div>
+
+ <div class="card">
+  <div class="title">Indian Premier League</div>
+  <div class="muted">IPL match updates and scorecards</div>
+ </div>
+
+ <div class="card">
+  <div class="title">International Cricket</div>
+  <div class="muted">Test • ODI • T20</div>
+ </div>
+</main>
+
+<footer>
+ PIXORA CRICKET © 2026<br>
+ Made for Cricket Fans
+</footer>
+</body>
+</html>
