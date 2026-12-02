@@ -1,0 +1,13 @@
+
+{
+  "name": "PIXORA CRICKET",
+  "short_name": "PIXORA",
+  "description": "Live Cricket Scores, IPL, World Cup and International Cricket",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071b16",
+  "theme_color": "#071b16",
+  "categories": ["sports", "entertainment"]
+}
