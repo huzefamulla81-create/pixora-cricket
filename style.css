@@ -1,0 +1,47 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #071b16;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.card {
+  transition: 0.2s ease;
+}
+
+.card:active {
+  transform: scale(0.98);
+}
+
+nav {
+  scrollbar-width: none;
+}
+
+nav::-webkit-scrollbar {
+  display: none;
+}
+
+.live {
+  letter-spacing: 1px;
+}
+
+footer {
+  border-top: 1px solid #244b39;
+}
